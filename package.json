@@ -9,7 +9,10 @@
     "preview": "vite preview --host 127.0.0.1",
     "test": "node --test tests/*.test.js",
     "seed": "node scripts/seed.mjs",
-    "format": "prettier --write src tests scripts docs *.json *.js *.html README.md"
+    "format": "prettier --write src tests scripts docs *.json *.js *.html README.md",
+    "repair:lockfile": "node scripts/repair-lockfile.mjs",
+    "check:lockfile": "node scripts/repair-lockfile.mjs --check",
+    "prebuild": "npm run check:lockfile"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.117.2",
