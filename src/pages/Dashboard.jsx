@@ -2,7 +2,9 @@ import { Link } from "react-router-dom";
 import { useApp } from "../context/AppContext";
 import { careers, careerBySlug } from "../data/catalog";
 import { analyze, duration } from "../engine/planner";
-import { Heading, CareerCard, Empty } from "../components/UI";
+import { Heading, CareerCard } from "../components/UI";
+import Tilt3D from "../components/Tilt3D";
+
 export default function Dashboard() {
   const { state } = useApp(),
     career = careerBySlug(state.target),
@@ -26,7 +28,7 @@ export default function Dashboard() {
       >
         Progress is a collection of thoughtful little steps.
       </Heading>
-      <section className="dashboard-focus panel">
+      <Tilt3D as="section" className="dashboard-focus panel" intensity={5}>
         <div>
           <p className="eyebrow">YOUR DIRECTION</p>
           <h2>{career?.title || "Your next chapter is open."}</h2>
@@ -48,31 +50,31 @@ export default function Dashboard() {
           <strong>{total ? Math.round((done / total) * 100) : 0}%</strong>
           <span>roadmap progress</span>
         </div>
-      </section>
+      </Tilt3D>
       <div className="grid four stats">
-        <div className="panel">
+        <Tilt3D className="panel" intensity={7}>
           <p>Skill match</p>
           <b className="stat">
             {career ? `${analyze(career, state.skills).score}%` : "—"}
           </b>
-        </div>
-        <div className="panel">
+        </Tilt3D>
+        <Tilt3D className="panel" intensity={7}>
           <p>Milestones completed</p>
           <b className="stat">
             {done}
             <small> / {total}</small>
           </b>
-        </div>
-        <div className="panel">
+        </Tilt3D>
+        <Tilt3D className="panel" intensity={7}>
           <p>Learning hours logged</p>
           <b className="stat">{hours}</b>
-        </div>
-        <div className="panel">
+        </Tilt3D>
+        <Tilt3D className="panel" intensity={7}>
           <p>Estimated weeks left</p>
           <b className="stat">
             {plan ? duration(plan, state.profile.weekly) : "—"}
           </b>
-        </div>
+        </Tilt3D>
       </div>
       <div className="section-line">
         <h2>Directions worth exploring</h2>
@@ -87,7 +89,7 @@ export default function Dashboard() {
           <CareerCard key={c.slug} career={c} />
         ))}
       </div>
-      <section className="panel">
+      <Tilt3D as="section" className="panel" intensity={4}>
         <h2>Your recent steps</h2>
         {state.activity.length ? (
           state.activity.slice(0, 6).map((a) => (
@@ -99,7 +101,7 @@ export default function Dashboard() {
         ) : (
           <p>Your first saved action will appear here.</p>
         )}
-      </section>
+      </Tilt3D>
     </>
   );
 }

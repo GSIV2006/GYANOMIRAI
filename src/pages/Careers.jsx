@@ -15,6 +15,7 @@ import {
 import { useApp } from "../context/AppContext";
 import { analyze, generate } from "../engine/planner";
 import { Heading, CareerCard, Empty, ResourceCard } from "../components/UI";
+import Tilt3D from "../components/Tilt3D";
 export function Explorer() {
   const [params, setParams] = useSearchParams(),
     [compare, setCompare] = useState([]),
@@ -136,7 +137,7 @@ export function Details() {
       </Heading>
       <div className="grid detail-grid">
         <div>
-          <div className="panel">
+          <Tilt3D className="panel" intensity={4}>
             <h2>The work, in practice</h2>
             <ul>
               {career.responsibilities.map((r) => (
@@ -148,8 +149,8 @@ export function Details() {
               <b>{career.project}</b>
             </p>
             <p>{career.activity}</p>
-          </div>
-          <div className="panel">
+          </Tilt3D>
+          <Tilt3D className="panel" intensity={4}>
             <h2>Skills to build</h2>
             {a.rows.map((r) => (
               <div className="requirement" key={r.skill}>
@@ -163,12 +164,12 @@ export function Details() {
                 <b>
                   {r.current} / {r.target}
                 </b>
-                <span className="chip">Weight {r.weight}</span>
+                <span className="meta-weight">Weight {r.weight}</span>
               </div>
             ))}
-          </div>
+          </Tilt3D>
         </div>
-        <aside className="panel summary-panel">
+        <Tilt3D as="aside" className="panel summary-panel" intensity={6}>
           <p className="eyebrow">YOUR STARTING POINT</p>
           <div className="big-score">
             {a.score}
@@ -205,7 +206,7 @@ export function Details() {
             estimated remaining learning hours, including a project and
             portfolio preparation.
           </p>
-        </aside>
+        </Tilt3D>
       </div>
       <h2 className="section-title">Related directions</h2>
       <div className="grid three">
@@ -251,13 +252,13 @@ export function Comparison() {
         </Empty>
       ) : (
         <>
-          <div className="panel">
+          <Tilt3D className="panel" intensity={4}>
             <h3>Shared skills</h3>
             <p>
               {shared.map((r) => skillById(r.skill).name).join(" · ") ||
                 "No single required skill is shared by all selected careers."}
             </p>
-          </div>
+          </Tilt3D>
           <div className="table-wrap">
             <table>
               <thead>

@@ -1,6 +1,8 @@
 import { useApp } from "../context/AppContext";
 import { Link } from "react-router-dom";
 import { Heading } from "../components/UI";
+import Tilt3D from "../components/Tilt3D";
+
 export default function Settings() {
   const { state, mode, user } = useApp();
   function exportData() {
@@ -29,7 +31,7 @@ export default function Settings() {
   return (
     <div className="narrow">
       <Heading eyebrow="YOUR WORKSPACE" title="Keep things on your terms." />
-      <div className="panel">
+      <Tilt3D className="panel" intensity={5}>
         <h2>Account and data</h2>
         <p>
           {mode === "cloud"
@@ -49,8 +51,8 @@ export default function Settings() {
             Edit profile and availability
           </Link>
         </div>
-      </div>
-      <div className="panel">
+      </Tilt3D>
+      <Tilt3D className="panel" intensity={5}>
         <h2>How planning works</h2>
         <p>
           GYANOMIRAI uses deterministic rules, editorial skill requirements and
@@ -60,7 +62,7 @@ export default function Settings() {
         <p>
           Motion follows your device’s reduced-motion accessibility preference.
         </p>
-      </div>
+      </Tilt3D>
     </div>
   );
 }

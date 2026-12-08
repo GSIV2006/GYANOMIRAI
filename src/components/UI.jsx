@@ -1,7 +1,9 @@
 import { Link, useNavigate } from "react-router-dom";
-import { Sparkles, Compass, Bookmark, Check } from "lucide-react";
+import { Sparkles, Compass, Bookmark, Check, ArrowUpRight } from "lucide-react";
 import { useApp } from "../context/AppContext";
 import { analyze } from "../engine/planner";
+import Tilt3D from "./Tilt3D";
+
 export function Heading({ eyebrow, title, children }) {
   return (
     <header className="page-heading">
@@ -11,10 +13,13 @@ export function Heading({ eyebrow, title, children }) {
     </header>
   );
 }
+
 export function Empty({ title, children, to, label }) {
   return (
-    <div className="panel empty">
-      <Compass size={36} />
+    <Tilt3D className="panel empty" intensity={5}>
+      <div className="empty-icon-3d" aria-hidden="true">
+        <Compass size={34} />
+      </div>
       <h2>{title}</h2>
       <p>{children}</p>
       {to && (
@@ -22,30 +27,34 @@ export function Empty({ title, children, to, label }) {
           {label}
         </Link>
       )}
-    </div>
+    </Tilt3D>
   );
 }
+
 export function Brand() {
   return (
     <Link className="brand" to="/">
-      <span className="brand-mark">
-        <Sparkles size={22} />
+      <span className="brand-mark" aria-hidden="true">
+        <Sparkles size={18} />
       </span>
-      GYANOMIRAI<span className="brand-jp">未来</span>
+      <span className="brand-wordmark">GYANOMIRAI</span>
     </Link>
   );
 }
+
 export function CareerCard({ career, compare = [], toggleCompare }) {
   const { state, commit, busy, mode } = useApp();
   const nav = useNavigate();
   const saved = state.favorites.includes(career.slug);
   const score = analyze(career, state.skills).score;
+  const isCompared = compare.includes(career.slug);
+
   return (
-    <article className="career-card">
+    <Tilt3D as="article" className="career-card" intensity={8}>
       <div className="card-top">
-        <span className="chip">{career.category}</span>
+        <span className="meta-line">{career.category}</span>
         <button
-          className="icon-button"
+          className="icon-button bookmark-btn"
           disabled={busy}
           aria-label={`${saved ? "Unsave" : "Save"} ${career.title}`}
           aria-pressed={saved}
@@ -63,46 +72,51 @@ export function CareerCard({ career, compare = [], toggleCompare }) {
               : nav("/signup")
           }
         >
-          <Bookmark size={19} fill={saved ? "currentColor" : "none"} />
+          <Bookmark size={18} fill={saved ? "currentColor" : "none"} />
         </button>
       </div>
       <div className={`career-art art-${career.slug}`} aria-hidden="true">
-        <span />
-        <span />
-        <span />
+        <span className="art-plane p1" />
+        <span className="art-plane p2" />
+        <span className="art-plane p3" />
+        <span className="art-grid" />
       </div>
-      <h2>
+      <h2 className="card-title-3d">
         <Link to={`/careers/${career.slug}`}>{career.title}</Link>
       </h2>
       <p>{career.overview}</p>
       <div className="card-bottom">
-        <span>
+        <span className="tabular">
           <b>{score ?? "—"}%</b> skill match
         </span>
         {toggleCompare && (
           <button
-            className="text-button"
-            aria-pressed={compare.includes(career.slug)}
+            className={`text-button compare-btn ${isCompared ? "is-selected" : ""}`}
+            aria-pressed={isCompared}
             onClick={() => toggleCompare(career.slug)}
           >
-            {compare.includes(career.slug) ? <Check size={16} /> : null}Compare
+            {isCompared ? <Check size={15} /> : null}
+            {isCompared ? "Selected" : "Compare"}
           </button>
         )}
       </div>
-    </article>
+    </Tilt3D>
   );
 }
+
 export function ResourceCard({ resource }) {
   return (
-    <article className="panel resource">
-      <span className="eyebrow">{resource.provider}</span>
+    <Tilt3D as="article" className="panel resource" intensity={7}>
+      <div className="meta-line">
+        <span>{resource.provider}</span>
+        <span aria-hidden="true">·</span>
+        <span>{resource.difficulty}</span>
+        <span aria-hidden="true">·</span>
+        <span>{resource.type}</span>
+      </div>
       <h3>{resource.title}</h3>
       <p>{resource.description}</p>
-      <div className="tags">
-        <span className="chip">{resource.difficulty}</span>
-        <span className="chip">{resource.type}</span>
-      </div>
-      <p className="small">
+      <p className="small tabular">
         Access checked {resource.verified} · Free learning materials
       </p>
       <a
@@ -112,7 +126,8 @@ export function ResourceCard({ resource }) {
         rel="noreferrer"
       >
         Open resource
+        <ArrowUpRight size={16} />
       </a>
-    </article>
+    </Tilt3D>
   );
 }

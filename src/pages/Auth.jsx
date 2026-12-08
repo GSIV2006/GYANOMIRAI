@@ -3,6 +3,7 @@ import { Link, useNavigate, useLocation } from "react-router-dom";
 import { supabase } from "../services/store";
 import { useApp } from "../context/AppContext";
 import { Heading } from "../components/UI";
+import Tilt3D from "../components/Tilt3D";
 export default function Auth() {
   const { enterLocal, configured } = useApp(),
     navigate = useNavigate(),
@@ -16,11 +17,24 @@ export default function Auth() {
     setBusy(true);
     setNotice("");
     try {
-      const { data, error } = await supabase.auth[
-        signup ? "signUp" : "signInWithPassword"
-      ]({ email, password });
+      const { data, error } = signup
+        ? await supabase.auth.signUp({
+            email,
+            password,
+            options: { emailRedirectTo: window.location.origin },
+          })
+        : await supabase.auth.signInWithPassword({ email, password });
       if (error) throw error;
       if (data.session) navigate("/dashboard");
+      else if (
+        signup &&
+        data.user &&
+        Array.isArray(data.user.identities) &&
+        data.user.identities.length === 0
+      )
+        setNotice(
+          "An account with this email already exists. Sign in instead.",
+        );
       else setNotice("Check your email to confirm your account, then sign in.");
     } catch (e) {
       setNotice(e.message);
@@ -36,7 +50,7 @@ export default function Auth() {
       >
         A little clarity goes a long way.
       </Heading>
-      <div className="panel">
+      <Tilt3D className="panel" intensity={3}>
         {configured ? (
           <form onSubmit={submit}>
             <label>
@@ -90,7 +104,7 @@ export default function Auth() {
             {signup ? "Already have an account? Sign in" : "Create an account"}
           </Link>
         )}
-      </div>
+      </Tilt3D>
     </div>
   );
 }

@@ -3,6 +3,8 @@ import { useApp } from "../context/AppContext";
 import { careerBySlug } from "../data/catalog";
 import { analyze } from "../engine/planner";
 import { Heading, Empty } from "../components/UI";
+import Tilt3D from "../components/Tilt3D";
+
 export default function Analysis() {
   const { slug } = useParams(),
     { state, commit, busy } = useApp(),
@@ -25,23 +27,23 @@ export default function Analysis() {
         {career.title} · Based on your current self-assessment.
       </Heading>
       <div className="grid three">
-        <div className="panel">
+        <Tilt3D className="panel" intensity={7}>
           <p>Overall match</p>
           <strong className="stat">{a.score ?? "—"}%</strong>
-        </div>
-        <div className="panel">
+        </Tilt3D>
+        <Tilt3D className="panel" intensity={7}>
           <p>Requirements met</p>
           <strong className="stat">
             {a.rows.filter((r) => !r.gap).length}
             <small> / {a.rows.length}</small>
           </strong>
-        </div>
-        <div className="panel">
+        </Tilt3D>
+        <Tilt3D className="panel" intensity={7}>
           <p>Skills to develop</p>
           <strong className="stat">{a.gaps.length}</strong>
-        </div>
+        </Tilt3D>
       </div>
-      <div className="panel">
+      <Tilt3D className="panel" intensity={4}>
         <h2>Your skills alongside the target</h2>
         <div
           className="skill-chart"
@@ -65,15 +67,15 @@ export default function Analysis() {
                   <i style={{ width: `${(r.target / 5) * 100}%` }} />
                 </div>
               </div>
-              <span>
+              <span className="tabular">
                 {r.current} / {r.target}
               </span>
             </div>
           ))}
-          <p className="small">Forest: your level · Blue: target · Scale 0–5</p>
+          <p className="small">Navy: your level · Lemon: target · Scale 0–5</p>
         </div>
-      </div>
-      <div className="panel">
+      </Tilt3D>
+      <Tilt3D className="panel" intensity={4}>
         <h2>Highest-priority gaps</h2>
         {a.gaps.length ? (
           a.gaps.map((r) => (
@@ -83,7 +85,7 @@ export default function Analysis() {
                 {r.current === 0 ? "Not learned" : `${r.current}/5 currently`} ·
                 target {r.target}/5
               </span>
-              <span className="chip">{r.gap} levels to develop</span>
+              <span className="meta-weight">{r.gap} levels to develop</span>
             </div>
           ))
         ) : (
@@ -112,8 +114,8 @@ export default function Analysis() {
             Update skills
           </Link>
         </div>
-      </div>
-      <details className="panel">
+      </Tilt3D>
+      <Tilt3D as="details" className="panel" intensity={3}>
         <summary>How your score is calculated</summary>
         <p>
           For each skill: achievement = min(current ÷ target, 1). Overall match
@@ -125,7 +127,7 @@ export default function Analysis() {
           This score is not an objective certification, a hiring probability or
           a guarantee of readiness.
         </p>
-      </details>
+      </Tilt3D>
     </>
   );
 }

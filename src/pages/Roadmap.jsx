@@ -3,6 +3,7 @@ import { useApp } from "../context/AppContext";
 import { careerBySlug, resources } from "../data/catalog";
 import { generate, duration } from "../engine/planner";
 import { Heading, Empty, ResourceCard } from "../components/UI";
+import Tilt3D from "../components/Tilt3D";
 export default function Roadmap() {
   const { state, commit, busy } = useApp(),
     [preview, setPreview] = useState(null),
@@ -102,10 +103,12 @@ export default function Roadmap() {
         </p>
       )}
       {preview && (
-        <section
+        <Tilt3D
+          as="section"
           className="panel review"
           role="region"
           aria-label="Review roadmap"
+          intensity={3}
         >
           <h2>Review your new plan</h2>
           <p>
@@ -152,7 +155,7 @@ export default function Roadmap() {
               Keep current plan
             </button>
           </div>
-        </section>
+        </Tilt3D>
       )}
       {!plan && !preview && (
         <Empty title="A blank page, full of possibility">
@@ -162,11 +165,11 @@ export default function Roadmap() {
       {plan && (
         <>
           <div className="section-line">
-            <p>
+            <p className="tabular">
               {plan.milestones.filter((m) => m.status === "Completed").length} /{" "}
               {plan.milestones.length} milestones completed
             </p>
-            <p>
+            <p className="tabular">
               About {duration(plan, state.profile.weekly)} weeks remaining ·
               estimate
             </p>
@@ -200,7 +203,12 @@ export default function Roadmap() {
                 plan.milestones
                   .filter((m) => m.phase === phase)
                   .map((m) => (
-                    <details className="milestone" key={m.key}>
+                    <Tilt3D
+                      as="details"
+                      className="milestone"
+                      key={m.key}
+                      intensity={3}
+                    >
                       <summary>
                         <span
                           className={`milestone-node ${m.status === "Completed" ? "done" : ""}`}
@@ -274,7 +282,7 @@ export default function Roadmap() {
                           </p>
                         )}
                       </div>
-                    </details>
+                    </Tilt3D>
                   ))
               )}
             </section>

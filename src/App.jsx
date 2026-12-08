@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import { useApp } from "./context/AppContext";
 import { Brand, Empty } from "./components/UI";
+import CustomCursor from "./components/Cursor";
 import Landing from "./pages/Landing";
 import Auth from "./pages/Auth";
 import Profile from "./pages/Profile";
@@ -48,6 +49,16 @@ function Protect({ children }) {
     return <Navigate to="/onboarding" replace />;
   return children;
 }
+function themeFor(pathname) {
+  if (pathname === "/") return "landing-split";
+  if (/^\/(careers|compare|analysis)/.test(pathname))
+    return "glacier-navy";
+  if (/^\/(dashboard|roadmap)/.test(pathname)) return "teal-cream";
+  if (pathname === "/library") return "cream-teal";
+  if (/^\/(onboarding|profile)/.test(pathname)) return "navy-mix";
+  if (pathname === "/settings") return "ink-mix";
+  return "ink-orchid";
+}
 export default function App() {
   const { mode, loading, error, busy, logout } = useApp(),
     { pathname } = useLocation(),
@@ -56,11 +67,7 @@ export default function App() {
     setMenu(false);
     window.scrollTo(0, 0);
   }, [pathname]);
-  const light = ["/onboarding", "/profile", "/library", "/settings"].includes(
-      pathname,
-    ),
-    ice = /^\/(careers|compare|analysis)/.test(pathname),
-    theme = light ? "sage" : ice ? "glacier" : "aurora";
+  const theme = themeFor(pathname);
   const routes = [
     ["/dashboard", "Overview", LayoutDashboard],
     ["/careers", "Explore careers", Compass],
@@ -73,6 +80,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <div className={`app theme-${theme}`}>
+        <CustomCursor />
         <a href="#main" className="skip">
           Skip to content
         </a>

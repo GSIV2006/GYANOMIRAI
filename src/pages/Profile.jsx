@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { useApp } from "../context/AppContext";
 import { skills, careers } from "../data/catalog";
 import { Heading } from "../components/UI";
+import Tilt3D from "../components/Tilt3D";
 export default function Profile() {
   const { state, commit, busy } = useApp(),
     nav = useNavigate();
@@ -63,7 +64,7 @@ export default function Profile() {
           </li>
         ))}
       </ol>
-      <form className="panel" onSubmit={submit}>
+      <Tilt3D as="form" className="panel" onSubmit={submit} intensity={3}>
         {step === 0 && (
           <>
             <h2>Tell us a little about yourself</h2>
@@ -246,7 +247,7 @@ export default function Profile() {
             {busy ? "Saving…" : step < 2 ? "Continue" : "Save my profile"}
           </button>
         </div>
-      </form>
+      </Tilt3D>
     </div>
   );
 }
