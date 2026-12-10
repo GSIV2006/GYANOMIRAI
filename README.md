@@ -1,204 +1,250 @@
 <div align="center">
 
-<!-- Animated 50/50 Glacier-Lemon & Navy-Lemon 3D Hero Header -->
-<a href="https://ais-pre-ajkbjyofhiiwryyuyapize-749836235519.asia-southeast1.run.app">
-  <img src="docs/assets/hero-header.svg" alt="GYANOMIRAI — Your future, thoughtfully built." width="100%" />
+<a href="https://gyanomirai.vercel.app">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1e3d,38:0d3b3e,74:63b3ed,100:f5e642&height=265&section=header&text=GYANOMIRAI&fontSize=76&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=ज्ञान%20(Gyan)%20·%20未来%20(Mirai)%20—%20Your%20future%2C%20thoughtfully%20built.&descAlignY=62&descSize=19" alt="GYANOMIRAI — Your future, thoughtfully built." width="100%" />
+</a>
+
+<a href="https://gyanomirai.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=700&size=21&duration=2600&pause=900&color=F5E642&center=true&vCenter=true&width=760&lines=50%2F50+Glacier-Lemon+%26+Navy-Lemon+3D+Landing+Experience;18+Curated+Career+Paths+%C2%B7+34+Prerequisite-Mapped+Skills;Deterministic+Weighted+Skill-Gap+Analysis+%26+4-Phase+Roadmaps;Supabase+PostgreSQL+%2B+Row-Level+Security+(save_workspace+RPC)" alt="GYANOMIRAI Dynamic Highlights" />
 </a>
 
 <br />
 
-<!-- Dynamic Tech & Product Badges -->
 <p>
-  <a href="https://ais-pre-ajkbjyofhiiwryyuyapize-749836235519.asia-southeast1.run.app">
-    <img src="https://img.shields.io/badge/LIVE_APP-LAUNCH_PREVIEW-f5e642?style=for-the-badge&logo=vercel&logoColor=0a1e3d" alt="Live App" />
+  <a href="https://gyanomirai.vercel.app">
+    <img src="https://img.shields.io/website?url=https%3A%2F%2Fgyanomirai.vercel.app&style=for-the-badge&label=LIVE%20APP&up_message=ONLINE%20%E2%9C%93&up_color=f5e642&logo=vercel&logoColor=0a1e3d" alt="Live App on Vercel" />
   </a>
   <a href="https://github.com/GSIV2006/GYANOMIRAI">
     <img src="https://img.shields.io/badge/GITHUB-GSIV2006%2FGYANOMIRAI-0a1e3d?style=for-the-badge&logo=github&logoColor=f5e642" alt="GitHub Repository" />
   </a>
-  <a href="#-deterministic-planning-engine">
-    <img src="https://img.shields.io/badge/ENGINE-100%25_DETERMINISTIC-0d3b3e?style=for-the-badge&logo=probot&logoColor=f6f1e4" alt="Deterministic Engine" />
+  <a href="https://github.com/GSIV2006/GYANOMIRAI/commits/main">
+    <img src="https://img.shields.io/github/last-commit/GSIV2006/GYANOMIRAI?style=for-the-badge&color=0d3b3e&labelColor=0a1e3d" alt="Last Commit" />
   </a>
-  <a href="#-deployment--testing">
-    <img src="https://img.shields.io/badge/TESTS-10%2F10_PASSING-ff6b1a?style=for-the-badge&logo=checkmarx&logoColor=ffffff" alt="10/10 Tests Passing" />
+  <a href="https://github.com/GSIV2006/GYANOMIRAI">
+    <img src="https://img.shields.io/github/repo-size/GSIV2006/GYANOMIRAI?style=for-the-badge&color=ff6b1a&labelColor=0a1e3d" alt="Repo Size" />
+  </a>
+  <a href="https://github.com/GSIV2006/GYANOMIRAI">
+    <img src="https://img.shields.io/github/stars/GSIV2006/GYANOMIRAI?style=for-the-badge&color=f472d0&labelColor=0c0b14" alt="GitHub Stars" />
   </a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/React-19.3.0-0a1e3d?style=flat-square&logo=react&logoColor=8fd3f4" alt="React 19.3" />
-  <img src="https://img.shields.io/badge/Vite-8.3.1-0a1e3d?style=flat-square&logo=vite&logoColor=f5e642" alt="Vite 8.3" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4.3.5-0d3b3e?style=flat-square&logo=tailwindcss&logoColor=e6f4fb" alt="Tailwind CSS 4" />
-  <img src="https://img.shields.io/badge/Framer_Motion-14.14.0-0c0b14?style=flat-square&logo=framer&logoColor=f472d0" alt="Framer Motion" />
-  <img src="https://img.shields.io/badge/Supabase-PostgreSQL_%2B_RLS-0d3b3e?style=flat-square&logo=supabase&logoColor=f5e642" alt="Supabase PostgreSQL + RLS" />
-  <img src="https://img.shields.io/badge/React_Router-7.18.4-0a1e3d?style=flat-square&logo=reactrouter&logoColor=ff6b1a" alt="React Router 7" />
+  <a href="#repository-map">
+    <img src="https://skillicons.dev/icons?i=react,vite,tailwind,js,postgres,supabase,vercel,github,vscode&theme=dark" alt="Tech Stack: React, Vite, Tailwind CSS, JavaScript, PostgreSQL, Supabase, Vercel, GitHub, VS Code" />
+  </a>
 </p>
 
-<h3>
-  <strong>ज्ञान (Gyan — Knowledge) · 未来 (Mirai — Future)</strong>
-</h3>
 <p>
+  <strong>ज्ञान (Gyan — Knowledge) · 未来 (Mirai — Future)</strong><br />
   <em>Knowledge shaping the future.</em> A tactile 3D, multi-theme career exploration, skill-gap analysis, and adaptive 4-phase roadmap platform powered by deterministic graph algorithms and Supabase Row-Level Security.
 </p>
 
-<!-- Quick Anchor Navigation -->
 <p>
-  <a href="#-3d-experience--visual-architecture"><strong>3D Visual System</strong></a> &nbsp;·&nbsp;
-  <a href="#-multi-world-color-system"><strong>Color Worlds</strong></a> &nbsp;·&nbsp;
-  <a href="#-deterministic-planning-engine"><strong>Planning Engine</strong></a> &nbsp;·&nbsp;
-  <a href="#-18-career-catalogue--free-library"><strong>18 Careers & Library</strong></a> &nbsp;·&nbsp;
-  <a href="#-database-architecture--rls"><strong>Supabase & RLS</strong></a> &nbsp;·&nbsp;
-  <a href="#-quick-start"><strong>Quick Start</strong></a> &nbsp;·&nbsp;
-  <a href="#-deployment--testing"><strong>Deploy & Test</strong></a>
+  <a href="#3d-experience-and-visual-architecture"><strong>3D Visual System</strong></a> &nbsp;·&nbsp;
+  <a href="#multi-world-color-system"><strong>Color Worlds</strong></a> &nbsp;·&nbsp;
+  <a href="#deterministic-planning-engine"><strong>Planning Engine</strong></a> &nbsp;·&nbsp;
+  <a href="#18-career-catalogue-and-free-library"><strong>18 Careers &amp; Library</strong></a> &nbsp;·&nbsp;
+  <a href="#database-architecture-and-rls"><strong>Supabase &amp; RLS</strong></a> &nbsp;·&nbsp;
+  <a href="#quick-start"><strong>Quick Start</strong></a> &nbsp;·&nbsp;
+  <a href="#deployment-and-testing"><strong>Deploy &amp; Test</strong></a>
 </p>
 
 </div>
 
-<img src="docs/assets/divider-3d.svg" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e6f4fb,25:f5e642,50:0a1e3d,75:0d3b3e,90:ff6b1a,100:f472d0&height=6&section=header" alt="" width="100%" />
 
-## ✨ 3D Experience & Visual Architecture
-
-<div align="center">
-  <img src="src/assets/images/gyanomirai_hero_showcase_1796918628006.jpg" alt="GYANOMIRAI 3D Isometric Showcase — Glacier Blue, Navy & Lemon Hero" width="100%" />
-</div>
-
-<br />
+## 3D Experience and Visual Architecture
 
 > [!IMPORTANT]
-> **75%+ Interactive 3D Surface Coverage without WebGL Bloat:** GYANOMIRAI achieves responsive hardware-accelerated 3D tilt, specular lighting sheen (`--mx`/`--my`), tactile extruded controls, and multi-layered perspective geometry using pure **CSS 3D Transforms + Pointer Physics (`Tilt3D.jsx`) + Framer Motion** — delivering fluid 60fps interactions on both desktop and mobile while fully honoring `prefers-reduced-motion`.
+> **75%+ Interactive 3D Surface Coverage without WebGL Bloat:** GYANOMIRAI delivers pointer-reactive 3D perspective tilt, dynamic radial specular sheen (`--mx` / `--my`), beveled extruded controls, and multi-layered parallax sculptures using pure **CSS 3D Transforms + [`Tilt3D.jsx`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/components/Tilt3D.jsx) + Framer Motion** — staying crisp at 60fps on desktop and mobile while honoring `prefers-reduced-motion`.
 
 <table>
-  <thead>
-    <tr>
-      <th width="33%" align="left">🧭 Tactile 3D Surfaces (<code>Tilt3D.jsx</code>)</th>
-      <th width="33%" align="left">🎯 Custom Diamond Reticle (<code>Cursor.jsx</code>)</th>
-      <th width="34%" align="left">🌐 Dual-Half Dynamic Landing</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-        <strong>Pointer-Reactive Depth &amp; Lighting</strong><br /><br />
-        Every card, panel, dashboard tile, and milestone responds dynamically to cursor angle with perspective rotation (<code>perspective(1100px)</code>), beveled bottom ledges (<code>0 5px 0</code>), top inner rims, and a moving radial specular sheen.
-      </td>
-      <td valign="top">
-        <strong>Context-Aware Morphing Hover</strong><br /><br />
-        A velocity-tilted diamond reticle tracks pointer momentum and morphs seamlessly across element states:<br />
-        • <code>interactive</code> → Un-rotated bracket frame<br />
-        • <code>card</code> → Dashed radial spotlight lens<br />
-        • <code>field</code> → Glowing slim I-beam caret<br />
-        • <code>pressed</code> → Spring click compression
-      </td>
-      <td valign="top">
-        <strong>50/50 Glacier-Lemon &amp; Navy-Lemon</strong><br /><br />
-        Top half pairs crisp <strong>Glacier Blue</strong> with <strong>Lemon</strong> highlights, floating 3D metric tiles (<code>18</code> paths, <code>34</code> skills, <code>04</code> phases), and a 4-layer orbital centerpiece. Bottom half transitions cleanly across a Lemon divider into <strong>Deep Navy</strong> staggered 3D feature cards.
-      </td>
-    </tr>
-  </tbody>
+<thead>
+<tr>
+<th width="33%" align="left">Tactile 3D Surfaces (<code>Tilt3D.jsx</code>)</th>
+<th width="33%" align="left">Morphing Diamond Reticle (<code>Cursor.jsx</code>)</th>
+<th width="34%" align="left">50/50 Dynamic Landing Stage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top">
+<strong>Pointer-Reactive Depth &amp; Sheen</strong><br /><br />
+Cards, feature blocks, dashboard tiles, and milestones react live to pointer coordinates with <code>perspective(1100px)</code> rotation, beveled bottom ledges (<code>0 5px 0</code>), top inner rims, and moving radial light reflections.<br /><br />
+<a href="https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/components/Tilt3D.jsx">View <code>Tilt3D.jsx</code> →</a>
+</td>
+<td valign="top">
+<strong>Velocity-Tilted Custom Cursor</strong><br /><br />
+A geometric diamond reticle follows pointer momentum and morphs across states:
+<ul>
+<li><code>interactive</code> → Un-rotated bracket frame</li>
+<li><code>card</code> → Dashed radial spotlight lens</li>
+<li><code>field</code> → Glowing slim I-beam caret</li>
+<li><code>pressed</code> → Spring click compression</li>
+</ul>
+<a href="https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/components/Cursor.jsx">View <code>Cursor.jsx</code> →</a>
+</td>
+<td valign="top">
+<strong>Glacier-Lemon Top + Navy-Lemon Bottom</strong><br /><br />
+Top half pairs <strong>Glacier Blue</strong> with <strong>Lemon</strong> highlights, floating 3D metric tiles (<code>18</code> paths, <code>34</code> skills, <code>04</code> phases), and a 4-layer orbital sculpture. Bottom half drops across a Lemon accent line into <strong>Deep Navy</strong> staggered 3D cards.<br /><br />
+<a href="https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/pages/Landing.jsx">View <code>Landing.jsx</code> →</a>
+</td>
+</tr>
+</tbody>
 </table>
 
-<img src="docs/assets/divider-3d.svg" alt="" width="100%" />
-
-## 🎨 Multi-World Color System
-
 <div align="center">
-  <img src="src/assets/images/gyanomirai_worlds_3d_1796918629043.jpg" alt="GYANOMIRAI Four Distinct 3D Visual Worlds" width="100%" />
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="https://quickchart.io/chart?w=540&h=300&devicePixelRatio=2&bkg=%2307152e&c=%7Btype%3A%27bar%27%2Cdata%3A%7Blabels%3A%5B%27Software%27%2C%27AI%20%26%20Data%27%2C%27Cloud%20%26%20Sec%27%2C%27Design%27%2C%27Business%27%2C%27Research%27%5D%2Cdatasets%3A%5B%7Blabel%3A%27Careers%27%2Cdata%3A%5B3%2C3%2C3%2C3%2C3%2C3%5D%2CbackgroundColor%3A%27%23f5e642%27%2CborderRadius%3A6%7D%2C%7Blabel%3A%27Skill%20Requirements%27%2Cdata%3A%5B15%2C15%2C15%2C13%2C13%2C12%5D%2CbackgroundColor%3A%27%238fd3f4%27%2CborderRadius%3A6%7D%5D%7D%2Coptions%3A%7Bplugins%3A%7Blegend%3A%7Blabels%3A%7Bcolor%3A%27%23f4faff%27%7D%7D%2Ctitle%3A%7Bdisplay%3Atrue%2Ctext%3A%2718%20Curated%20Careers%20Across%206%20Domains%27%2Ccolor%3A%27%23f5e642%27%7D%7D%2Cscales%3A%7Bx%3A%7Bticks%3A%7Bcolor%3A%27%23c2d8ee%27%7D%2Cgrid%3A%7Bcolor%3A%27rgba(255%2C255%2C255%2C0.08)%27%7D%7D%2Cy%3A%7Bticks%3A%7Bcolor%3A%27%23c2d8ee%27%7D%2Cgrid%3A%7Bcolor%3A%27rgba(255%2C255%2C255%2C0.08)%27%7D%7D%7D%7D%7D" alt="18 Curated Careers Across 6 Domains Chart" width="100%" />
+</td>
+<td align="center" width="50%">
+<img src="https://quickchart.io/chart?w=540&h=300&devicePixelRatio=2&bkg=%230a1e3d&c=%7Btype%3A%27radar%27%2Cdata%3A%7Blabels%3A%5B%27Programming%27%2C%27Algorithms%27%2C%27SQL%27%2C%27APIs%27%2C%27Testing%27%2C%27Git%27%5D%2Cdatasets%3A%5B%7Blabel%3A%27Target%20Level%27%2Cdata%3A%5B4%2C4%2C4%2C4%2C4%2C3%5D%2CborderColor%3A%27%23f5e642%27%2CbackgroundColor%3A%27rgba(245%2C230%2C66%2C0.24)%27%2CpointBackgroundColor%3A%27%23f5e642%27%7D%2C%7Blabel%3A%27Current%20Skills%27%2Cdata%3A%5B3%2C2%2C3%2C2%2C1%2C3%5D%2CborderColor%3A%27%238fd3f4%27%2CbackgroundColor%3A%27rgba(143%2C211%2C244%2C0.28)%27%2CpointBackgroundColor%3A%27%238fd3f4%27%7D%5D%7D%2Coptions%3A%7Bplugins%3A%7Blegend%3A%7Blabels%3A%7Bcolor%3A%27%23ffffff%27%7D%7D%2Ctitle%3A%7Bdisplay%3Atrue%2Ctext%3A%27Weighted%20Skill-Gap%20Radar%20(0%E2%80%935%20Scale)%27%2Ccolor%3A%27%23f5e642%27%7D%7D%2Cscales%3A%7Br%3A%7Bmin%3A0%2Cmax%3A5%2Cgrid%3A%7Bcolor%3A%27rgba(255%2C255%2C255%2C0.18)%27%7D%2CangleLines%3A%7Bcolor%3A%27rgba(255%2C255%2C255%2C0.18)%27%7D%2CpointLabels%3A%7Bcolor%3A%27%23e6f4fb%27%7D%2Cticks%3A%7Bdisplay%3Afalse%7D%7D%7D%7D%7D" alt="Weighted Skill-Gap Radar Chart" width="100%" />
+</td>
+</tr>
+</table>
 </div>
 
-<br />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e6f4fb,25:f5e642,50:0a1e3d,75:0d3b3e,90:ff6b1a,100:f472d0&height=6&section=header" alt="" width="100%" />
 
-Rather than painting every route with one static palette, `themeFor(pathname)` in [`src/App.jsx`](src/App.jsx) switches intentionally between dedicated visual worlds while keeping typography (`Bricolage Grotesque`, `Plus Jakarta Sans`, `JetBrains Mono`), 3D card depth, and tactile controls unified.
+## Multi-World Color System
 
-| Visual World | Routes | Primary Palette Swatches | Purpose & Mood |
+Rather than painting every route with one static palette, `themeFor(pathname)` in [`src/App.jsx`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/App.jsx) switches intentionally across distinct visual worlds while keeping `Bricolage Grotesque`, `Plus Jakarta Sans`, `JetBrains Mono`, 3D card depth, and tactile buttons unified in [`src/styles/main.css`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/styles/main.css).
+
+| Visual World | Routes | Primary Palette Swatches | Purpose &amp; Mood |
 | :--- | :--- | :--- | :--- |
-| **Glacier & Lemon / Navy Split** | `/` | ![#e6f4fb](https://img.shields.io/badge/Glacier-%23e6f4fb-e6f4fb?style=flat-square) ![#f5e642](https://img.shields.io/badge/Lemon-%23f5e642-f5e642?style=flat-square) ![#0a1e3d](https://img.shields.io/badge/Navy-%230a1e3d-0a1e3d?style=flat-square) | High-contrast 50/50 editorial entry & 3D stage |
-| **Glacier Blue, Navy & Lemon** | `/careers`, `/careers/:slug`, `/compare`, `/analysis` | ![#ffffff](https://img.shields.io/badge/White-%23ffffff-ffffff?style=flat-square) ![#e6f4fb](https://img.shields.io/badge/Glacier-%23e6f4fb-e6f4fb?style=flat-square) ![#0a1e3d](https://img.shields.io/badge/Navy-%230a1e3d-0a1e3d?style=flat-square) ![#f5e642](https://img.shields.io/badge/Lemon-%23f5e642-f5e642?style=flat-square) | Crisp analytical discovery, charts & comparison |
-| **Deep Teal, Cream & Orange** | `/dashboard`, `/roadmap` | ![#0d3b3e](https://img.shields.io/badge/Deep_Teal-%230d3b3e-0d3b3e?style=flat-square) ![#f6f1e4](https://img.shields.io/badge/Cream-%23f6f1e4-f6f1e4?style=flat-square) ![#ff6b1a](https://img.shields.io/badge/Orange-%23ff6b1a-ff6b1a?style=flat-square) | Focused daily study workspace & active roadmaps |
-| **Cream & Deep Teal Mix** | `/library` | ![#f6f1e4](https://img.shields.io/badge/Cream-%23f6f1e4-f6f1e4?style=flat-square) ![#0d3b3e](https://img.shields.io/badge/Teal-%230d3b3e-0d3b3e?style=flat-square) ![#ff6b1a](https://img.shields.io/badge/Orange-%23ff6b1a-ff6b1a?style=flat-square) | Warm editorial reading room for free resources |
-| **Ink & Orchid Pink** | `/login`, `/signup` | ![#0c0b14](https://img.shields.io/badge/Ink-%230c0b14-0c0b14?style=flat-square) ![#f472d0](https://img.shields.io/badge/Orchid-%23f472d0-f472d0?style=flat-square) ![#ffa6e7](https://img.shields.io/badge/Glow-%23ffa6e7-ffa6e7?style=flat-square) | Dramatic dark entry & authentication gateway |
-| **Navy & Ink Mix Worlds** | `/onboarding`, `/profile`, `/settings` | ![#0a1e3d](https://img.shields.io/badge/Navy-%230a1e3d-0a1e3d?style=flat-square) ![#0c0b14](https://img.shields.io/badge/Ink-%230c0b14-0c0b14?style=flat-square) ![#f472d0](https://img.shields.io/badge/Orchid-%23f472d0-f472d0?style=flat-square) | Structured profile calibration & account controls |
+| **Glacier &amp; Lemon / Navy Split** | `/` | ![Glacier](https://img.shields.io/badge/Glacier-%23e6f4fb-e6f4fb?style=flat-square) ![Lemon](https://img.shields.io/badge/Lemon-%23f5e642-f5e642?style=flat-square) ![Navy](https://img.shields.io/badge/Navy-%230a1e3d-0a1e3d?style=flat-square) | High-contrast 50/50 editorial entry &amp; 3D hero stage |
+| **Glacier Blue, Navy &amp; Lemon** | `/careers`, `/careers/:slug`, `/compare`, `/analysis` | ![White](https://img.shields.io/badge/White-%23ffffff-ffffff?style=flat-square) ![Glacier](https://img.shields.io/badge/Glacier-%23e6f4fb-e6f4fb?style=flat-square) ![Navy](https://img.shields.io/badge/Navy-%230a1e3d-0a1e3d?style=flat-square) ![Lemon](https://img.shields.io/badge/Lemon-%23f5e642-f5e642?style=flat-square) | Crisp analytical discovery, skill bars &amp; comparison |
+| **Deep Teal, Cream &amp; Orange** | `/dashboard`, `/roadmap` | ![Deep Teal](https://img.shields.io/badge/Deep_Teal-%230d3b3e-0d3b3e?style=flat-square) ![Cream](https://img.shields.io/badge/Cream-%23f6f1e4-f6f1e4?style=flat-square) ![Orange](https://img.shields.io/badge/Orange-%23ff6b1a-ff6b1a?style=flat-square) | Focused daily study workspace &amp; milestone tracking |
+| **Cream &amp; Deep Teal Mix** | `/library` | ![Cream](https://img.shields.io/badge/Cream-%23f6f1e4-f6f1e4?style=flat-square) ![Teal](https://img.shields.io/badge/Teal-%230d3b3e-0d3b3e?style=flat-square) ![Orange](https://img.shields.io/badge/Orange-%23ff6b1a-ff6b1a?style=flat-square) | Warm editorial reading room for free resources |
+| **Ink &amp; Orchid Pink** | `/login`, `/signup` | ![Ink](https://img.shields.io/badge/Ink-%230c0b14-0c0b14?style=flat-square) ![Orchid](https://img.shields.io/badge/Orchid-%23f472d0-f472d0?style=flat-square) ![Glow](https://img.shields.io/badge/Glow-%23ffa6e7-ffa6e7?style=flat-square) | Dramatic dark entry &amp; authentication gateway |
+| **Navy &amp; Ink Mix Worlds** | `/onboarding`, `/profile`, `/settings` | ![Navy](https://img.shields.io/badge/Navy-%230a1e3d-0a1e3d?style=flat-square) ![Ink](https://img.shields.io/badge/Ink-%230c0b14-0c0b14?style=flat-square) ![Orchid](https://img.shields.io/badge/Orchid-%23f472d0-f472d0?style=flat-square) | Structured profile calibration &amp; account controls |
 
-<img src="docs/assets/divider-3d.svg" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e6f4fb,25:f5e642,50:0a1e3d,75:0d3b3e,90:ff6b1a,100:f472d0&height=6&section=header" alt="" width="100%" />
 
-## ⚙️ Deterministic Planning Engine
-
-<div align="center">
-  <img src="docs/assets/engine-3d-pipeline.svg" alt="GYANOMIRAI Deterministic Skill-Gap & Roadmap Pipeline" width="100%" />
-</div>
-
-<br />
+## Deterministic Planning Engine
 
 > [!NOTE]
-> **Transparent Math — Not a Black-Box Model:** [`src/engine/planner.js`](src/engine/planner.js) computes every match score, priority rank, and duration deterministically with zero paid LLM dependencies and no fabricated job-readiness claims.
+> **Transparent Math — Zero Hidden Models:** [`src/engine/planner.js`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/engine/planner.js) computes every match score, priority order, and calendar duration deterministically without paid AI APIs or fabricated job-readiness promises.
+
+```mermaid
+flowchart LR
+  classDef glacier fill:#e6f4fb,stroke:#0a1e3d,stroke-width:2px,color:#0a1e3d
+  classDef lemon fill:#f5e642,stroke:#0a1e3d,stroke-width:2px,color:#0a1e3d
+  classDef teal fill:#0d3b3e,stroke:#f6f1e4,stroke-width:2px,color:#f6f1e4
+  classDef orange fill:#ff6b1a,stroke:#ffffff,stroke-width:2px,color:#ffffff
+
+  A["01 · Skill Matrix<br/>Self-Assessed (0–5) + Hours/wk"]:::glacier --> B["02 · Weighted Match Engine<br/>Score = Σ(w · min(c/t, 1)) / Σw × 100"]:::lemon
+  B --> C["03 · DFS Prerequisite Sort<br/>Foundations Before Dependents"]:::teal
+  C --> D["04 · Adaptive 4-Phase Plan<br/>Carry Progress · Flag Obsolete"]:::orange
+```
+
+<br />
 
 <table>
-  <thead>
-    <tr>
-      <th width="50%" align="left">📐 Skill-Gap Scoring Formula</th>
-      <th width="50%" align="left">⏱️ Effort, Ordering &amp; Regeneration</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-
-```text
-Skill Achievement  = min(Current / Target, 1)
+<thead>
+<tr>
+<th width="50%" align="left">Skill-Gap Scoring Formula</th>
+<th width="50%" align="left">Effort, DFS Ordering &amp; Regeneration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top">
+<pre><code>Skill Achievement  = min(Current / Target, 1)
 Weighted Match (%) = round( Σ(Weight × Achievement) / Σ(Weight) × 100 )
-Gap Priority Score = Weight × (1 − Achievement)
-```
-
-* **Proficiency Scale (`0–5`):** `0` Not learned → `5` Highly proficient
-* **Missing Skills:** Treated explicitly as `0` achievement
-* **Up-to-3 Career Comparison:** Highlights shared transferable skills vs. unique missing gaps
-
-      </td>
-      <td valign="top">
-
-```text
-Milestone Hours = ceil(Missing Levels × Hours/Level × (1 + Weight/20))
-Total Weeks     = ceil(Remaining Hours / Weekly Availability)
-```
-
-* **DFS Prerequisite Sort:** Automatically inserts foundational dependencies ahead of target skills and guards against cycles
-* **Non-Destructive Regeneration:** Carries over matching progress & logged hours, flags removed milestones as obsolete, and retains read-only snapshots of prior roadmap versions
-
-      </td>
-    </tr>
-  </tbody>
+Gap Priority Score = Weight × (1 − Achievement)</code></pre>
+<ul>
+<li><strong>Proficiency Scale (<code>0–5</code>):</strong> <code>0</code> Not learned → <code>5</code> Highly proficient</li>
+<li><strong>Missing Skills:</strong> Treated explicitly as <code>0</code> achievement</li>
+<li><strong>Up-to-3 Comparison:</strong> Highlights shared transferable skills vs. unique missing gaps</li>
+</ul>
+</td>
+<td valign="top">
+<pre><code>Milestone Hours = ceil(Missing Levels × Hours/Level × (1 + Weight/20))
+Total Weeks     = ceil(Remaining Hours / Weekly Availability)</code></pre>
+<ul>
+<li><strong>DFS Prerequisite Sort:</strong> Automatically inserts foundational dependencies ahead of target skills and guards against cycles</li>
+<li><strong>Non-Destructive Regeneration:</strong> Carries over matching progress &amp; logged hours, flags removed milestones as obsolete, and retains read-only snapshots of prior versions</li>
+</ul>
+</td>
+</tr>
+</tbody>
 </table>
 
-### 🧱 Four-Phase Roadmap Structure
+### Four-Phase Roadmap Structure
 
-| Phase | Name | Focus | Typical Anchor |
-| :---: | :--- | :--- | :--- |
-| **01** | **Foundation** | Prerequisite fundamentals unlocked via topological DFS | Core baseline concepts |
-| **02** | **Core Skills** | High-weight technical & domain competencies | Weighted career requirements |
-| **03** | **Practical Application** | Hands-on career-specific portfolio capstone | `30h` structured real build |
-| **04** | **Career Preparation** | Case study writeup, testing audit & interview readiness | `12h` showcase & prep |
+<table>
+<tr>
+<td width="58%" valign="top">
+<table>
+<thead>
+<tr>
+<th align="center">Phase</th>
+<th align="left">Name</th>
+<th align="left">Focus</th>
+<th align="left">Anchor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><strong>01</strong></td>
+<td><strong>Foundation</strong></td>
+<td>Prerequisite fundamentals unlocked via topological DFS</td>
+<td>Baseline mastery</td>
+</tr>
+<tr>
+<td align="center"><strong>02</strong></td>
+<td><strong>Core Skills</strong></td>
+<td>High-weight technical &amp; domain competencies</td>
+<td>Weighted career skills</td>
+</tr>
+<tr>
+<td align="center"><strong>03</strong></td>
+<td><strong>Practical Application</strong></td>
+<td>Hands-on career-specific portfolio capstone</td>
+<td><code>30h</code> structured build</td>
+</tr>
+<tr>
+<td align="center"><strong>04</strong></td>
+<td><strong>Career Preparation</strong></td>
+<td>Case study writeup, testing audit &amp; interview prep</td>
+<td><code>12h</code> showcase &amp; prep</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td width="42%" align="center" valign="middle">
+<img src="https://quickchart.io/chart?w=460&h=270&devicePixelRatio=2&bkg=%2307152e&c=%7Btype%3A%27doughnut%27%2Cdata%3A%7Blabels%3A%5B%27Phase%201%3A%20Foundation%27%2C%27Phase%202%3A%20Core%20Skills%27%2C%27Phase%203%3A%20Project%20(30h)%27%2C%27Phase%204%3A%20Prep%20(12h)%27%5D%2Cdatasets%3A%5B%7Bdata%3A%5B22%2C38%2C28%2C12%5D%2CbackgroundColor%3A%5B%27%238fd3f4%27%2C%27%23f5e642%27%2C%27%23ff6b1a%27%2C%27%23f472d0%27%5D%2CborderColor%3A%27%2307152e%27%2CborderWidth%3A4%7D%5D%7D%2Coptions%3A%7Bcutout%3A%2758%25%27%2Cplugins%3A%7Blegend%3A%7Bposition%3A%27bottom%27%2Clabels%3A%7Bcolor%3A%27%23f4faff%27%2Cpadding%3A12%7D%7D%2Ctitle%3A%7Bdisplay%3Atrue%2Ctext%3A%274-Phase%20Roadmap%20Effort%20Split%27%2Ccolor%3A%27%23f5e642%27%7D%7D%7D%7D" alt="4-Phase Roadmap Effort Split" width="100%" />
+</td>
+</tr>
+</table>
 
-<img src="docs/assets/divider-3d.svg" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e6f4fb,25:f5e642,50:0a1e3d,75:0d3b3e,90:ff6b1a,100:f472d0&height=6&section=header" alt="" width="100%" />
 
-## 🧭 18-Career Catalogue & Free Library
+## 18-Career Catalogue and Free Library
 
-GYANOMIRAI ships with **18 individually curated career profiles**, **34 prerequisite-linked skills**, and **12 verified free primary-source learning resources** (`2026-12-04`) — explicitly flagging any incomplete skill-to-resource coverage instead of inventing fake links.
+GYANOMIRAI ships in [`src/data/catalog.js`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/data/catalog.js) with **18 individually curated career profiles**, **34 prerequisite-linked skills**, and **12 verified free primary-source learning resources** (`2026-12-04`) — explicitly labeling incomplete resource mappings instead of inventing placeholder links.
 
-| Domain | Careers (`18 Total`) | Example Capstone Projects |
+| Domain | Careers (`18 Total`) | Capstone Portfolio Projects |
 | :--- | :--- | :--- |
 | **Software Development** | Software Developer · Frontend Developer · Backend Developer | Tested campus inventory system · Accessible study planner · Library lending API |
 | **AI and Data** | AI/ML Engineer · Data Analyst · Data Scientist | Document classifier · Public transport reliability study · Synthetic retention audit |
-| **Cloud & Cybersecurity** | Cybersecurity Analyst · Cloud Engineer · DevOps Engineer | Defensive log lab · Resilient container architecture · Reproducible CI/CD pipeline |
+| **Cloud &amp; Cybersecurity** | Cybersecurity Analyst · Cloud Engineer · DevOps Engineer | Defensive log lab · Resilient container architecture · Reproducible CI/CD pipeline |
 | **Design and Product** | UI/UX Designer · Product Manager · Business Analyst | Campus service redesign · Student discovery brief · Course registration workflow |
-| **Business & Emerging Tech** | Digital Marketing Specialist · Blockchain Developer · BI Analyst | Organic campaign plan · Local chain certificate registry · Retail ops dashboard |
-| **Research & Engineering** | Robotics Engineer · Computer Vision Engineer · NLP Engineer | Line-following robot sim · Plant image classifier · Multilingual text explorer |
+| **Business &amp; Emerging Tech** | Digital Marketing Specialist · Blockchain Developer · BI Analyst | Organic campaign plan · Local chain certificate registry · Retail ops dashboard |
+| **Research &amp; Engineering** | Robotics Engineer · Computer Vision Engineer · NLP Engineer | Line-following robot sim · Plant image classifier · Multilingual text explorer |
 
 <details>
-<summary><strong>📚 Expand Complete Free Resource Library (12 Verified Primary Sources) &amp; Feature Checklist</strong></summary>
+<summary><strong>Expand Complete Free Resource Library (12 Verified Primary Sources) &amp; Feature Checklist</strong></summary>
 
 <br />
 
 | Provider | Resource Title | Mapped Skills | Difficulty |
 | :--- | :--- | :--- | :---: |
 | **Harvard** | [CS50: Introduction to Computer Science](https://cs50.harvard.edu/x/) | Programming, Python, Algorithms, SQL, Git | Beginner |
-| **MDN** | [Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development) | HTML & CSS, JavaScript, React, Testing, APIs | Beginner |
+| **MDN** | [Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development) | HTML &amp; CSS, JavaScript, React, Testing, APIs | Beginner |
 | **Hugging Face** | [Open machine learning courses](https://huggingface.co/learn) | Machine Learning, NLP, Computer Vision, Robotics | Intermediate |
 | **Ethereum.org** | [Ethereum development docs](https://ethereum.org/en/developers/docs/) | Solidity, Security, JavaScript | Intermediate |
 | **Microsoft Learn** | [Self-paced learning paths](https://learn.microsoft.com/en-us/training/) | Cloud, Power BI, Security, SQL | Beginner |
@@ -210,98 +256,86 @@ GYANOMIRAI ships with **18 individually curated career profiles**, **34 prerequi
 | **Google Search Central** | [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) | SEO, Marketing | Beginner |
 | **Docker** | [Docker 101 tutorial](https://www.docker.com/101-tutorial/) | Containers | Beginner |
 
-*Plus full support for:* Search & category filters, bookmarks, up-to-3 career comparisons, multi-step onboarding, editable learning-hour logs, JSON workspace export, and explicit offline browser-local exploration mode.
+*Also built in:* search &amp; category filtering, saved bookmarks, up-to-3 career comparisons, multi-step onboarding, editable learning-hour logs, JSON workspace export, and explicit offline browser-local mode.
 
 </details>
 
-<img src="docs/assets/divider-3d.svg" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e6f4fb,25:f5e642,50:0a1e3d,75:0d3b3e,90:ff6b1a,100:f472d0&height=6&section=header" alt="" width="100%" />
 
-## 🛡️ Database Architecture & RLS
+## Database Architecture and RLS
 
-<div align="center">
-  <img src="src/assets/images/gyanomirai_db_3d_1796918629778.jpg" alt="GYANOMIRAI 11-Table PostgreSQL Schema Protected by Row Level Security" width="100%" />
-</div>
-
-<br />
-
-All user workspaces live in Supabase PostgreSQL (`jzpzybltcjhkarytnqmn`) using **11 relational tables**, UUID primary keys, composite foreign keys, strict `CHECK` constraints, and **Row Level Security** (`anon` revoked on all tables). Persistence executes atomically via the `SECURITY INVOKER` stored procedure `public.save_workspace(payload jsonb, expected_revision integer)`, preventing stale multi-tab overwrites.
+All user workspaces live in Supabase PostgreSQL using **11 relational tables**, UUID primary keys, composite foreign keys, strict `CHECK` constraints, and **Row-Level Security** (`anon` revoked on all tables). Persistence executes atomically via the `SECURITY INVOKER` stored procedure `public.save_workspace(payload jsonb, expected_revision integer)`, preventing stale multi-tab overwrites.
 
 ```mermaid
 flowchart LR
-  U[Auth User · auth.uid] -->|RLS Own Row| P[(profiles · revision lock)]
-  P -->|Atomic RPC save_workspace| US[(user_skills)]
-  P -->|Versioned Snapshot| R[(roadmaps)]
-  R -->|Composite FK| RM[(roadmap_milestones)]
-  RM --> MR[(milestone_resources)]
-  P --> UA[(user_activity)]
-  C[(careers)] --> CS[(career_skills)] --> S[(skills)]
-  C --> CP[(career_projects)]
-  RES[(resources)] --> MR
+  classDef navy fill:#0a1e3d,stroke:#f5e642,stroke-width:2px,color:#ffffff
+  classDef teal fill:#0d3b3e,stroke:#8fd3f4,stroke-width:2px,color:#f6f1e4
+  classDef glacier fill:#e6f4fb,stroke:#0a1e3d,stroke-width:1.5px,color:#0a1e3d
+
+  U["Auth User · auth.uid"]:::navy -->|RLS Own Row| P[("profiles · revision lock")]:::navy
+  P -->|Atomic RPC save_workspace| US[("user_skills")]:::teal
+  P -->|Versioned Snapshot| R[("roadmaps")]:::teal
+  R -->|Composite FK| RM[("roadmap_milestones")]:::teal
+  RM --> MR[("milestone_resources")]:::teal
+  P --> UA[("user_activity")]:::teal
+  C[("careers")]:::glacier --> CS[("career_skills")]:::glacier --> S[("skills")]:::glacier
+  C --> CP[("career_projects")]:::glacier
+  RES[("resources")]:::glacier --> MR
 ```
 
 | SQL Script | Purpose | Execution Rule |
 | :--- | :--- | :--- |
-| [`supabase/001_schema.sql`](supabase/001_schema.sql) | Tables, indexes, RLS policies & `save_workspace` RPC | Apply **once** on an empty database |
-| [`supabase/002_seed.sql`](supabase/002_seed.sql) | Idempotent catalogue seed generated by `npm run seed` | Re-run safely after catalogue edits |
-| [`supabase/003_verify.sql`](supabase/003_verify.sql) | Read-only schema, count & constraint diagnostics | Safe to run anytime |
-| [`supabase/004_rls_test.sql`](supabase/004_rls_test.sql) | Transactional cross-user isolation & stale-revision check | Automatically rolls back test rows |
+| [`supabase/001_schema.sql`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/supabase/001_schema.sql) | 11 tables, indexes, RLS policies &amp; `save_workspace` RPC | Apply **once** on an empty database |
+| [`supabase/002_seed.sql`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/supabase/002_seed.sql) | Idempotent catalogue seed generated by `npm run seed` | Re-run safely after catalogue edits |
+| [`supabase/003_verify.sql`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/supabase/003_verify.sql) | Read-only schema, count &amp; constraint diagnostics | Safe to run anytime |
+| [`supabase/004_rls_test.sql`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/supabase/004_rls_test.sql) | Transactional cross-user isolation &amp; stale-revision check | Automatically rolls back test rows |
 
-<img src="docs/assets/divider-3d.svg" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e6f4fb,25:f5e642,50:0a1e3d,75:0d3b3e,90:ff6b1a,100:f472d0&height=6&section=header" alt="" width="100%" />
 
-## ⚡ Quick Start
+## Quick Start
 
 > [!TIP]
 > Prefer **Node 22.12+ or Node 24+**. Never place a `service_role` key inside any `VITE_` variable — only use your public URL and publishable/anon key.
 
 <table>
-  <thead>
-    <tr>
-      <th width="50%" align="left">1️⃣ Clone &amp; Run Locally</th>
-      <th width="50%" align="left">2️⃣ Configure <code>.env.local</code></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-
-```bash
-git clone https://github.com/GSIV2006/GYANOMIRAI.git
+<thead>
+<tr>
+<th width="50%" align="left">1. Clone &amp; Run Locally</th>
+<th width="50%" align="left">2. Configure <code>.env.local</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top">
+<pre><code>git clone https://github.com/GSIV2006/GYANOMIRAI.git
 cd GYANOMIRAI
 npm install
-npm run dev
-```
-
-Vite serves the app on `http://localhost:3000` with `/sb` reverse proxy routing configured in [`vite.config.js`](vite.config.js).
-
-      </td>
-      <td valign="top">
-
-```dotenv
-VITE_SUPABASE_URL=https://YOUR_PROJECT.supabase.co
-VITE_SUPABASE_ANON_KEY=YOUR_PUBLISHABLE_KEY
-```
-
-Copy [`.env.example`](.env.example) to `.env.local`. Both legacy `anon` JWTs and new `sb_publishable_*` keys are supported.
-
-      </td>
-    </tr>
-  </tbody>
+npm run dev</code></pre>
+<p>Vite serves the app on <code>http://localhost:3000</code> with <code>/sb</code> reverse proxy routing configured in <a href="https://github.com/GSIV2006/GYANOMIRAI/blob/main/vite.config.js"><code>vite.config.js</code></a>.</p>
+</td>
+<td valign="top">
+<pre><code>VITE_SUPABASE_URL=https://YOUR_PROJECT.supabase.co
+VITE_SUPABASE_ANON_KEY=YOUR_PUBLISHABLE_KEY</code></pre>
+<p>Copy <a href="https://github.com/GSIV2006/GYANOMIRAI/blob/main/.env.example"><code>.env.example</code></a> to <code>.env.local</code>. Both legacy <code>anon</code> JWTs and new <code>sb_publishable_*</code> keys are supported.</p>
+</td>
+</tr>
+</tbody>
 </table>
 
-### 📜 Available Scripts
+### Available Scripts
 
 | Command | Description |
 | :--- | :--- |
 | `npm run dev` | Starts Vite development server (`0.0.0.0:3000`) with `/sb` Supabase proxy |
-| `npm test` | Runs all **10 automated tests** (`tests/planner.test.js` & `tests/lockfile.test.js`) |
+| `npm test` | Runs all **10 automated tests** (`tests/planner.test.js` &amp; `tests/lockfile.test.js`) |
 | `npm run build` | Builds optimized production bundle into `dist/` |
 | `npm run preview` | Previews production bundle locally on port `3000` |
 | `npm run seed` | Regenerates `supabase/002_seed.sql` from `src/data/catalog.js` |
 | `npm run format` | Formats source, tests, scripts, docs, and configs with Prettier |
 
-<img src="docs/assets/divider-3d.svg" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e6f4fb,25:f5e642,50:0a1e3d,75:0d3b3e,90:ff6b1a,100:f472d0&height=6&section=header" alt="" width="100%" />
 
-## 🗂️ Repository Map
+## Repository Map
 
 ```text
 GYANOMIRAI/
@@ -332,65 +366,62 @@ GYANOMIRAI/
 │       └── main.css          # Multi-world tokens, 3D geometry & responsive rules
 ├── supabase/                 # Schema, seed, verification & RLS test SQL
 ├── tests/                    # Node unit tests for planner engine & lockfile hygiene
-├── docs/                     # Architecture notes, brief, QA guide & 3D SVG assets
+├── docs/                     # Architecture notes, brief, QA guide & build status
 ├── vercel.json               # SPA fallback routing for React Router refreshes
 └── vite.config.js            # Port 3000 binding + same-origin /sb proxy
 ```
 
-<img src="docs/assets/divider-3d.svg" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:e6f4fb,25:f5e642,50:0a1e3d,75:0d3b3e,90:ff6b1a,100:f472d0&height=6&section=header" alt="" width="100%" />
 
-## 🚀 Deployment & Testing
+## Deployment and Testing
 
 <table>
-  <thead>
-    <tr>
-      <th width="50%" align="left">☁️ Deploy to Vercel</th>
-      <th width="50%" align="left">✅ Automated Verification</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-
-1. Push repository to GitHub (excluding `.env.local`, `node_modules`, and `dist`).
-2. Import into [Vercel](https://vercel.com/docs/frameworks/frontend/vite) using the **Vite** preset (`npm run build` → `dist`).
-3. Add `VITE_SUPABASE_URL` & `VITE_SUPABASE_ANON_KEY` in Environment Variables and redeploy.
-4. Update **Supabase Auth → URL Configuration** Site URL & Redirect URLs to your Vercel domain.
-
-      </td>
-      <td valign="top">
-
-```bash
-npm test && npm run build
-```
-
-All **10 unit tests** validate:
-- Catalogue integrity (18 careers, weights, targets)
-- Weighted scoring, capping & missing skill handling
-- Cycle-safe DFS prerequisite ordering & duration scaling
-- Non-destructive roadmap regeneration & transferable career-switch progress
-
-      </td>
-    </tr>
-  </tbody>
+<thead>
+<tr>
+<th width="50%" align="left">Deploy to Vercel</th>
+<th width="50%" align="left">Automated Verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top">
+<ol>
+<li>Push repository to GitHub (excluding <code>.env.local</code>, <code>node_modules</code>, and <code>dist</code>).</li>
+<li>Import into <a href="https://vercel.com/docs/frameworks/frontend/vite">Vercel</a> using the <strong>Vite</strong> preset (<code>npm run build</code> → <code>dist</code>).</li>
+<li>Add <code>VITE_SUPABASE_URL</code> &amp; <code>VITE_SUPABASE_ANON_KEY</code> in Environment Variables and redeploy.</li>
+<li>Update <strong>Supabase Auth → URL Configuration</strong> Site URL &amp; Redirect URLs to <a href="https://gyanomirai.vercel.app"><code>https://gyanomirai.vercel.app</code></a>.</li>
+</ol>
+</td>
+<td valign="top">
+<pre><code>npm test &amp;&amp; npm run build</code></pre>
+<p>All <strong>10 unit tests</strong> validate:</p>
+<ul>
+<li>Catalogue integrity (18 careers, weights, targets)</li>
+<li>Weighted scoring, capping &amp; missing skill handling</li>
+<li>Cycle-safe DFS prerequisite ordering &amp; duration scaling</li>
+<li>Non-destructive regeneration &amp; transferable career-switch progress</li>
+</ul>
+</td>
+</tr>
+</tbody>
 </table>
 
 <details>
-<summary><strong>📖 Further Documentation in <code>/docs</code></strong></summary>
+<summary><strong>Further Documentation in <code>/docs</code></strong></summary>
 
-- [`docs/PROJECT_BRIEF.md`](docs/PROJECT_BRIEF.md) — Product identity, feature specs, and UX principles
-- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — Data flow, `save_workspace` transaction semantics & math
-- [`docs/TESTING.md`](docs/TESTING.md) — End-to-end manual acceptance & cross-user RLS checklist
-- [`docs/BUILD_STATUS.md`](docs/BUILD_STATUS.md) — Verification status & environment notes
+- [`docs/PROJECT_BRIEF.md`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/docs/PROJECT_BRIEF.md) — Product identity, feature specs, and UX principles
+- [`docs/ARCHITECTURE.md`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/docs/ARCHITECTURE.md) — Data flow, `save_workspace` transaction semantics &amp; math
+- [`docs/TESTING.md`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/docs/TESTING.md) — End-to-end manual acceptance &amp; cross-user RLS checklist
+- [`docs/BUILD_STATUS.md`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/docs/BUILD_STATUS.md) — Verification status &amp; environment notes
 
 </details>
 
 <br />
 
 <div align="center">
-  <a href="https://ais-pre-ajkbjyofhiiwryyuyapize-749836235519.asia-southeast1.run.app">
-    <img src="https://img.shields.io/badge/EXPLORE_GYANOMIRAI-LIVE_NOW-0a1e3d?style=for-the-badge&logo=compass&logoColor=f5e642" alt="Explore GYANOMIRAI" />
+  <a href="https://gyanomirai.vercel.app">
+    <img src="https://img.shields.io/badge/EXPLORE_GYANOMIRAI-LIVE_NOW-0a1e3d?style=for-the-badge&logo=compass&logoColor=f5e642" alt="Explore GYANOMIRAI Live" />
   </a>
-  <br /><br />
-  <sub>Built with React 19, Vite 8, Framer Motion, Tailwind CSS v4, and Supabase PostgreSQL · <strong>GYANOMIRAI — Your future, thoughtfully built.</strong></sub>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1e3d,35:0d3b3e,70:ff6b1a,100:f472d0&height=120&section=footer&text=Built%20with%20React%2019%20%C2%B7%20Vite%208%20%C2%B7%20Framer%20Motion%20%C2%B7%20Supabase%20PostgreSQL&fontSize=16&fontColor=f5e642&fontAlignY=72" alt="GYANOMIRAI Footer" width="100%" />
